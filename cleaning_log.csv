@@ -1,0 +1,6 @@
+issue,rule,rows_affected
+Missing Ship Mode,Replace the single null with explicit 'Unknown' so the order is retained and the missingness remains visible.,1
+Placeholder Ship Mode values,Standardize 'Not Available' and 'unknown' to 'Unknown' for one consistent category.,5
+Exact duplicate rows,"Checked full-row duplicates; none found, so no rows were removed.",0
+Order Date format,Parse as datetime and write in YYYY-MM-DD ISO format; all source values parsed successfully.,9994
+Numeric range validation,"Validated Postal Code, cost price, List Price, Quantity and Discount Percent; no invalid ranges found (postal code treated as numeric identifier).",0
